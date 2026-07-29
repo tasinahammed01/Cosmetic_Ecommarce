@@ -1,0 +1,26 @@
+const productsRoot = "/images/Products";
+
+export const imageAssets = {
+  beautyFlatlay: `${productsRoot}/beauty-flatlay.png`,
+  blushPackshot: `${productsRoot}/blush-duo.png`,
+  creamJarPackshot: `${productsRoot}/cream-jar.png`,
+  editorialWoman: `${productsRoot}/editorial-woman.png`,
+  foundationPackshot: `${productsRoot}/foundation.png`,
+  serumPackshot: `${productsRoot}/serum-duo.png`,
+  floralMakeupFlatlay: `${productsRoot}/photo-1571875257727-256c39da42af_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y29zbWV0aWNzfGVufDB8MnwwfHx8MA==.png`,
+  tonerWithAloe: `${productsRoot}/photo-1596099832784-ffd0f966e8b8_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzR8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  luxuryMakeupFlatlay: `${productsRoot}/photo-1598452963314-b09f397a5c48_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJlYXV0eXxlbnwwfDJ8MHx8fDA=.png`,
+  paleBeautyCollection: `${productsRoot}/photo-1598528738936-c50861cc75a9_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmVhdXR5fGVufDB8MnwwfHx8MA==.png`,
+  vanityCollection: `${productsRoot}/photo-1608979048467-6194dabc6a3d_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y29zbWV0aWNzfGVufDB8MnwwfHx8MA==.png`,
+  complexionCollection: `${productsRoot}/photo-1608979087030-1a1ab4d262c1_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  coolToneMakeup: `${productsRoot}/photo-1608979107966-fc844310b0b7_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTB8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  botanicalSerum: `${productsRoot}/photo-1615683565481-ba01cf7c6963_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjJ8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  hairTreatment: `${productsRoot}/photo-1618331755914-6397194df631_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDJ8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  skincareLineup: `${productsRoot}/photo-1629198688000-71f23e745b6e_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2tpbmNhcmV8ZW58MHwyfDB8fHww.png`,
+  moisturizerStillLife: `${productsRoot}/photo-1629198735660-e39ea93f5c18_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHNraW5jYXJlfGVufDB8MnwwfHx8MA==.png`,
+  lipColourScene: `${productsRoot}/photo-1631214499887-88e7084d7f64_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjR8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  creamStillLife: `${productsRoot}/photo-1763503839418-2b45c3d7a3c3_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDh8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  serumBottles: `${productsRoot}/photo-1763987300719-fd27c51a3227_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nzh8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  skincareBottles: `${productsRoot}/photo-1766142167641-507c80e35eb9_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTl8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+  eveningLipCampaign: `${productsRoot}/photo-1760860992755-c432351d47e9_fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjN8fGNvc21ldGljc3xlbnwwfDJ8MHx8fDA=.png`,
+} as const;
